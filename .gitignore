@@ -6,6 +6,10 @@ dist/
 build/
 *.egg-info/
 
+# Lambda packaging artifacts (built by backend/build_package.py)
+backend/package/
+backend/deployment.zip
+
 # Python
 __pycache__/
 *.py[cod]
